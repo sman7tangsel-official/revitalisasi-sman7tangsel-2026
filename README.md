@@ -1,1 +1,0 @@
-# revitalisasi-sman7tangsel-2026
